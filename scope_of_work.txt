@@ -1,0 +1,12 @@
+SCOPE OF WORK
+
+1. 5 responsive HTML pages: Home, Games, Game Detail, Register, About
+2. Shared header with logo and nav links across all pages
+3. Hamburger menu toggle on mobile (below 768px) using JavaScript
+4. Shared footer with copyright text and social links across all pages
+5. Single external CSS file with CSS custom properties for all brand colours
+6. Genre filter bar on the Games page with JavaScript logic
+7. Registration form with inline field validation and success/error messages
+8. Game detail page with specs table, screenshots, and Play Now button
+9. Team cards and mission statement on the About page
+10. No frameworks, no backend, no inline styles, no inline scripts

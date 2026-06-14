@@ -1,0 +1,69 @@
+1. All 5 HTML files are present in the root folder: index.html, games.html, game-detail.html, register.html, and about.html.
+
+2. The file css/style.css exists and is the only CSS file in the delivery.
+
+3. Exactly 3 JavaScript files are present: js/main.js, js/games.js, and js/register.js.
+
+4. No inline style attributes appear in any of the 5 HTML files.
+
+5. No inline script blocks appear in any of the 5 HTML files.
+
+6. css/style.css defines all 9 brand colours as CSS custom properties inside a :root block.
+
+7. Orbitron is loaded via Google Fonts and applied to all h1, h2, and h3 elements across all pages.
+
+8. Inter is loaded via Google Fonts and applied to all body text, labels, and buttons across all pages.
+
+9. The primary background colour #0D0D0D and accent colour #00F5FF are applied across the site with no substitutions.
+
+10. No CSS framework link tags (Bootstrap, Tailwind, Materialize, or similar) appear in any HTML file.
+
+11. All multi-column layouts collapse to a single column on viewports below 768px.
+
+12. The maximum content width is 1280px and is centred on viewports wider than 1280px.
+
+13. All 5 pages share an identical header with navigation links in order: Home, Games, About, Register.
+
+14. The NexusPlay logo text in the header uses Orbitron font and colour #00F5FF and links to index.html.
+
+15. On viewports below 768px, a hamburger icon appears and clicking it toggles the navigation links using JavaScript in main.js.
+
+16. All 5 pages share an identical footer containing the text "© 2026 NexusPlay Entertainment Pvt. Ltd. All rights reserved." and social media references for Twitter, Instagram, and Discord.
+
+17. The home page hero section uses data/hero-bg.jpg as a CSS background-image, with heading "Play Without Limits" and subheading "Discover. Compete. Conquer."
+
+18. The hero section contains a "Browse Games" button linking to games.html and a "Register Now" button linking to register.html.
+
+19. The Featured Games section on the home page displays exactly 3 game cards, each containing a thumbnail (game1.jpg, game2.jpg, game3.jpg), a game title, a genre tag, a description of at most 20 words, and a "Play Now" button.
+
+20. The "Why NexusPlay?" section displays exactly 4 feature items with titles matching exactly: "100+ Games", "Free to Play", "Daily Tournaments", and "Community First".
+
+21. The games page displays a filter bar with exactly 5 buttons labelled "All", "Action", "Puzzle", "Strategy", and "Racing", and the active button has #00F5FF as its border colour.
+
+22. Clicking a filter button on the games page shows only cards whose data-genre attribute matches the selection, and clicking "All" shows all 9 cards. This logic is in games.js.
+
+23. The games page displays exactly 9 game cards in a 3-column grid on desktop, each containing a thumbnail (game1.jpg through game9.jpg), a title, a genre tag, a star rating in text form, and a "Details" button.
+
+24. The game detail page hero uses data/game-detail-hero.jpg as a full-width image overlaid with the title "Void Runner" and genre "Action".
+
+25. The game detail page contains a specs table with exactly 6 rows: Developer (NexusPlay Studios), Genre (Action), Platform (Browser), Release Year (2024), Rating (4.5 / 5), Price (Free).
+
+26. The game detail page Screenshots section displays exactly 3 images (screenshot1.jpg, screenshot2.jpg, screenshot3.jpg) in a horizontal row.
+
+27. The game detail page contains a full-width button labelled "Play Now - Free" with background colour #00F5FF.
+
+28. The registration form contains all 8 fields: Full Name, Username, Email, Password, Confirm Password, Date of Birth, Country dropdown (at least 5 options), and Agree to Terms checkbox.
+
+29. Each registration field shows an inline error message in colour #FF3131 directly below the field when its validation rule is not met.
+
+30. The registration form validates that the Username field contains only alphanumeric characters and underscores and is between 4 and 20 characters long.
+
+31. The registration form validates that the Date of Birth entered results in an age of at least 13 years from the current date.
+
+32. On successful registration form submission the page does not reload, event.preventDefault() is called, and the message "Account created successfully!" appears in colour #39FF14.
+
+33. The About page Mission Statement section contains the heading "Our Mission" and the exact sentence: "To make high-quality gaming accessible to everyone, everywhere, for free."
+
+34. The About page Team section displays exactly 4 cards in a 2x2 grid with names and roles matching exactly: Arjun Mehta (CEO and Founder), Priya Nair (Head of Design), Rohan Das (Lead Developer), Sneha Pillai (Community Manager).
+
+35. Every img element across all 5 pages has an alt attribute with a descriptive non-empty value.

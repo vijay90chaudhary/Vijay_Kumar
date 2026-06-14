@@ -1,0 +1,1 @@
+Build a responsive 5-page online gaming website for NexusPlay Entertainment using HTML5, CSS3, and vanilla JavaScript only. The site includes a homepage, game catalogue, game detail, registration, and about page with a dark gaming aesthetic.
